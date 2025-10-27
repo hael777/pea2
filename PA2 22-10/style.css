@@ -1,0 +1,115 @@
+.navbar {
+    background-color: #222;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #1e90ff;
+}
+.contenedor {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.contenido {
+    background-color: white;
+    border: 3px solid #1e90ff;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 800px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contenido h2 {
+    color: #d32f2f;
+    text-align: center;
+}
+
+.contenido p {
+    color: #333;
+    line-height: 1.6;
+}
+.lista-cursos {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.lista-cursos li {
+    background-color: #fafafa;
+    border-left: 3px solid #28a745;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.lista-cursos h3 {
+    margin: 0 0 5px;
+    color: #000;
+}
+
+.lista-cursos p {
+    margin: 0;
+    color: #555;
+}
+.contacto {
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+.contacto a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+.contacto a:hover {
+    text-decoration: underline;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+    color: #333;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+.icono-curso {
+  width: 60px;        
+  height: auto;
+  opacity: 0.4;        
+  margin-left: 10px;   
+  vertical-align: middle; 
+  
+}
+.icono2{
+  width: 60px;        
+  height: auto;
+  opacity: 0.4;        
+  margin-left: 10px;   
+  vertical-align: middle;
+}
+.icono3{
+      width: 60px;        
+  height: auto;
+  opacity: 0.4;        
+  margin-left: 10px;   
+  vertical-align: middle;
+}
